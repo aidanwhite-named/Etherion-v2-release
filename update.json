@@ -1,0 +1,15 @@
+{
+ "version": "0.3.0",
+ "files": {
+  "mac": {
+   "url": "https://github.com/aidanwhite-named/Etherion-v2-release/releases/download/v0.3.0/ETHERION-V2-0.3.0-mac.dmg",
+   "sha256": "9f0a8245596d6d067dc1e3a9b571f4b5eaaf5afa44aca14529a7652d4418da12",
+   "size": 69964028
+  },
+  "windows": {
+   "url": "https://github.com/aidanwhite-named/Etherion-v2-release/releases/download/v0.3.0/ETHERION-V2-0.3.0-windows.zip",
+   "sha256": "5f188eeb4269b119f70dc97ec64da9186b8a25bb251c9f9fa544caa7307106cd",
+   "size": 55499937
+  }
+ }
+}
