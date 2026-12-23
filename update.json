@@ -1,20 +1,20 @@
 {
- "version": "0.7.0",
+ "version": "0.7.1",
  "files": {
   "mac": {
-   "url": "https://github.com/aidanwhite-named/Etherion-v2-release/releases/download/v0.7.0/ETHERION-V2-0.7.0-mac.dmg",
-   "sha256": "88cf9cdc6c494c8f3df26fc685e4568b846718ca66a2d3ea7e72de31125c87de",
-   "size": 144125721
+   "url": "https://github.com/aidanwhite-named/Etherion-v2-release/releases/download/v0.7.1/ETHERION-V2-0.7.1-mac.dmg",
+   "sha256": "9cb9e5cfca0cb955a4d86e87c2043e2c77233722b99379c300fa0b5fb030db32",
+   "size": 143594199
   },
   "windows-setup": {
-   "url": "https://github.com/aidanwhite-named/Etherion-v2-release/releases/download/v0.7.0/ETHERION-V2-0.7.0-windows-setup.exe",
-   "sha256": "20d49e4206d5180ff196560e9feae7079b5025ba89da0959b3552ecb77dad976",
-   "size": 117202308
+   "url": "https://github.com/aidanwhite-named/Etherion-v2-release/releases/download/v0.7.1/ETHERION-V2-0.7.1-windows-setup.exe",
+   "sha256": "c270e5a3629fc7f25c9bf0064881b0b182841c47f77e022ce3ef7d3462351e43",
+   "size": 117211815
   },
   "windows": {
-   "url": "https://github.com/aidanwhite-named/Etherion-v2-release/releases/download/v0.7.0/ETHERION-V2-0.7.0-windows.zip",
-   "sha256": "1329da058a8d37081e4d5c2d2240e0ce7db533b1e9d3aad1181ab9357bf4ee43",
-   "size": 128323816
+   "url": "https://github.com/aidanwhite-named/Etherion-v2-release/releases/download/v0.7.1/ETHERION-V2-0.7.1-windows.zip",
+   "sha256": "92a9a14181fd217b47a598c5002bc10501e5a4a485585241e2aaea3756a8d263",
+   "size": 128324116
   }
  }
 }
